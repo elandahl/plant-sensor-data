@@ -1,0 +1,979 @@
+{
+  "generated_utc": "2026-12-05T11:58:11Z",
+  "data_commit": "62faae2",
+  "integrity_commit": "d68a23b",
+  "outcomes": {
+    "peak_dT_F": "Peak height (\u00b0F)",
+    "t_peak_s": "Time to peak (s)",
+    "shape_mismatch_F": "Shape mismatch (\u00b0F)"
+  },
+  "covariates": {
+    "baseline_mean_F": "Room temperature (\u00b0F)",
+    "baseline_RH": "Room humidity (%RH)",
+    "hour_local": "Time of day (Chicago hour)",
+    "abs_drift_F": "Room change over 30 min (\u00b0F)"
+  },
+  "summary": {
+    "n_train": 2871,
+    "n_holdout": 1896,
+    "correlations_train": {
+      "peak_dT_F": {
+        "label": "Peak height (\u00b0F)",
+        "by_covariate": {
+          "baseline_mean_F": {
+            "label": "Room temperature (\u00b0F)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.061,
+              "Byrne417_12": 0.082
+            },
+            "spearman_mean": 0.011,
+            "abs_spearman_mean": 0.011
+          },
+          "baseline_RH": {
+            "label": "Room humidity (%RH)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.007,
+              "Byrne417_12": -0.026
+            },
+            "spearman_mean": -0.017,
+            "abs_spearman_mean": 0.017
+          },
+          "hour_local": {
+            "label": "Time of day (Chicago hour)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.004,
+              "Byrne417_12": 0.012
+            },
+            "spearman_mean": 0.004,
+            "abs_spearman_mean": 0.004
+          },
+          "abs_drift_F": {
+            "label": "Room change over 30 min (\u00b0F)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.131,
+              "Byrne417_12": -0.076
+            },
+            "spearman_mean": -0.104,
+            "abs_spearman_mean": 0.104
+          }
+        },
+        "max_abs_spearman_mean": 0.104
+      },
+      "t_peak_s": {
+        "label": "Time to peak (s)",
+        "by_covariate": {
+          "baseline_mean_F": {
+            "label": "Room temperature (\u00b0F)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.032,
+              "Byrne417_12": -0.033
+            },
+            "spearman_mean": -0.033,
+            "abs_spearman_mean": 0.033
+          },
+          "baseline_RH": {
+            "label": "Room humidity (%RH)",
+            "spearman_by_node": {
+              "Byrne417_11": 0.01,
+              "Byrne417_12": -0.006
+            },
+            "spearman_mean": 0.002,
+            "abs_spearman_mean": 0.002
+          },
+          "hour_local": {
+            "label": "Time of day (Chicago hour)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.06,
+              "Byrne417_12": -0.027
+            },
+            "spearman_mean": -0.043,
+            "abs_spearman_mean": 0.043
+          },
+          "abs_drift_F": {
+            "label": "Room change over 30 min (\u00b0F)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.015,
+              "Byrne417_12": -0.046
+            },
+            "spearman_mean": -0.03,
+            "abs_spearman_mean": 0.03
+          }
+        },
+        "max_abs_spearman_mean": 0.043
+      },
+      "shape_mismatch_F": {
+        "label": "Shape mismatch (\u00b0F)",
+        "by_covariate": {
+          "baseline_mean_F": {
+            "label": "Room temperature (\u00b0F)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.198,
+              "Byrne417_12": -0.173
+            },
+            "spearman_mean": -0.185,
+            "abs_spearman_mean": 0.185
+          },
+          "baseline_RH": {
+            "label": "Room humidity (%RH)",
+            "spearman_by_node": {
+              "Byrne417_11": 0.02,
+              "Byrne417_12": 0.067
+            },
+            "spearman_mean": 0.044,
+            "abs_spearman_mean": 0.044
+          },
+          "hour_local": {
+            "label": "Time of day (Chicago hour)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.03,
+              "Byrne417_12": -0.061
+            },
+            "spearman_mean": -0.045,
+            "abs_spearman_mean": 0.045
+          },
+          "abs_drift_F": {
+            "label": "Room change over 30 min (\u00b0F)",
+            "spearman_by_node": {
+              "Byrne417_11": 0.082,
+              "Byrne417_12": 0.024
+            },
+            "spearman_mean": 0.053,
+            "abs_spearman_mean": 0.053
+          }
+        },
+        "max_abs_spearman_mean": 0.185
+      }
+    },
+    "correlations_holdout": {
+      "peak_dT_F": {
+        "label": "Peak height (\u00b0F)",
+        "by_covariate": {
+          "baseline_mean_F": {
+            "label": "Room temperature (\u00b0F)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.177,
+              "Byrne417_12": -0.053
+            },
+            "spearman_mean": -0.115,
+            "abs_spearman_mean": 0.115
+          },
+          "baseline_RH": {
+            "label": "Room humidity (%RH)",
+            "spearman_by_node": {
+              "Byrne417_11": 0.095,
+              "Byrne417_12": 0.002
+            },
+            "spearman_mean": 0.049,
+            "abs_spearman_mean": 0.049
+          },
+          "hour_local": {
+            "label": "Time of day (Chicago hour)",
+            "spearman_by_node": {
+              "Byrne417_11": 0.037,
+              "Byrne417_12": 0.039
+            },
+            "spearman_mean": 0.038,
+            "abs_spearman_mean": 0.038
+          },
+          "abs_drift_F": {
+            "label": "Room change over 30 min (\u00b0F)",
+            "spearman_by_node": {
+              "Byrne417_11": 0.002,
+              "Byrne417_12": -0.033
+            },
+            "spearman_mean": -0.015,
+            "abs_spearman_mean": 0.015
+          }
+        },
+        "max_abs_spearman_mean": 0.115
+      },
+      "t_peak_s": {
+        "label": "Time to peak (s)",
+        "by_covariate": {
+          "baseline_mean_F": {
+            "label": "Room temperature (\u00b0F)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.116,
+              "Byrne417_12": -0.104
+            },
+            "spearman_mean": -0.11,
+            "abs_spearman_mean": 0.11
+          },
+          "baseline_RH": {
+            "label": "Room humidity (%RH)",
+            "spearman_by_node": {
+              "Byrne417_11": 0.081,
+              "Byrne417_12": 0.013
+            },
+            "spearman_mean": 0.047,
+            "abs_spearman_mean": 0.047
+          },
+          "hour_local": {
+            "label": "Time of day (Chicago hour)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.041,
+              "Byrne417_12": -0.012
+            },
+            "spearman_mean": -0.027,
+            "abs_spearman_mean": 0.027
+          },
+          "abs_drift_F": {
+            "label": "Room change over 30 min (\u00b0F)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.002,
+              "Byrne417_12": -0.1
+            },
+            "spearman_mean": -0.051,
+            "abs_spearman_mean": 0.051
+          }
+        },
+        "max_abs_spearman_mean": 0.11
+      },
+      "shape_mismatch_F": {
+        "label": "Shape mismatch (\u00b0F)",
+        "by_covariate": {
+          "baseline_mean_F": {
+            "label": "Room temperature (\u00b0F)",
+            "spearman_by_node": {
+              "Byrne417_11": -0.048,
+              "Byrne417_12": -0.198
+            },
+            "spearman_mean": -0.123,
+            "abs_spearman_mean": 0.123
+          },
+          "baseline_RH": {
+            "label": "Room humidity (%RH)",
+            "spearman_by_node": {
+              "Byrne417_11": 0.18,
+              "Byrne417_12": 0.202
+            },
+            "spearman_mean": 0.191,
+            "abs_spearman_mean": 0.191
+          },
+          "hour_local": {
+            "label": "Time of day (Chicago hour)",
+            "spearman_by_node": {
+              "Byrne417_11": 0.034,
+              "Byrne417_12": 0.084
+            },
+            "spearman_mean": 0.059,
+            "abs_spearman_mean": 0.059
+          },
+          "abs_drift_F": {
+            "label": "Room change over 30 min (\u00b0F)",
+            "spearman_by_node": {
+              "Byrne417_11": 0.146,
+              "Byrne417_12": 0.107
+            },
+            "spearman_mean": 0.127,
+            "abs_spearman_mean": 0.127
+          }
+        },
+        "max_abs_spearman_mean": 0.191
+      }
+    },
+    "correction_peak_train": {
+      "outcome": "peak_dT_F",
+      "outcome_label": "Peak height (\u00b0F)",
+      "predictors": [
+        "Room temperature",
+        "Room humidity",
+        "|30-min room change|",
+        "Time-of-day (sine/cosine)"
+      ],
+      "by_node": {
+        "Byrne417_11": {
+          "n": 1435,
+          "r2": 0.0162,
+          "iqr_raw": 0.1112,
+          "iqr_residual": 0.1073,
+          "iqr_ratio_residual_over_raw": 0.9647,
+          "coef": {
+            "intercept": 1.2151,
+            "room_temperature_F": 0.00018,
+            "room_humidity_pct": -0.00024,
+            "abs_drift_F": -0.01961,
+            "sin_hour": -0.00063,
+            "cos_hour": 0.01339
+          }
+        },
+        "Byrne417_12": {
+          "n": 1436,
+          "r2": 0.0208,
+          "iqr_raw": 0.089,
+          "iqr_residual": 0.0916,
+          "iqr_ratio_residual_over_raw": 1.0293,
+          "coef": {
+            "intercept": 0.84839,
+            "room_temperature_F": 0.00354,
+            "room_humidity_pct": -0.00012,
+            "abs_drift_F": -0.01045,
+            "sin_hour": -0.002,
+            "cos_hour": 0.00898
+          }
+        }
+      },
+      "mean_r2": 0.0185,
+      "mean_iqr_ratio": 0.997
+    },
+    "correction_peak_holdout": {
+      "outcome": "peak_dT_F",
+      "outcome_label": "Peak height (\u00b0F)",
+      "predictors": [
+        "Room temperature",
+        "Room humidity",
+        "|30-min room change|",
+        "Time-of-day (sine/cosine)"
+      ],
+      "by_node": {
+        "Byrne417_11": {
+          "n": 948,
+          "r2": 0.0298,
+          "iqr_raw": 0.0817,
+          "iqr_residual": 0.0771,
+          "iqr_ratio_residual_over_raw": 0.9428,
+          "coef": {
+            "intercept": 1.53692,
+            "room_temperature_F": -0.00384,
+            "room_humidity_pct": -0.00139,
+            "abs_drift_F": -0.00359,
+            "sin_hour": -0.00493,
+            "cos_hour": -0.00591
+          }
+        },
+        "Byrne417_12": {
+          "n": 948,
+          "r2": 0.0181,
+          "iqr_raw": 0.089,
+          "iqr_residual": 0.0882,
+          "iqr_ratio_residual_over_raw": 0.9914,
+          "coef": {
+            "intercept": 1.27714,
+            "room_temperature_F": -0.0017,
+            "room_humidity_pct": -0.00136,
+            "abs_drift_F": -0.00394,
+            "sin_hour": -0.00363,
+            "cos_hour": -0.0058
+          }
+        }
+      },
+      "mean_r2": 0.0239,
+      "mean_iqr_ratio": 0.9671
+    },
+    "humidity_season": {
+      "by_node": {
+        "Byrne417_11": {
+          "train_median_RH": 42.7,
+          "holdout_median_RH": 26.24,
+          "rh_holdout_over_train": 0.614,
+          "train_median_peak_F": 1.2244,
+          "holdout_median_peak_F": 1.2146,
+          "peak_holdout_over_train": 0.992,
+          "train_median_room_F": 71.05,
+          "holdout_median_room_F": 73.22,
+          "spearman_peak_vs_RH_train": -0.007,
+          "spearman_peak_vs_RH_holdout": 0.095,
+          "spearman_peak_vs_RH_all": 0.038
+        },
+        "Byrne417_12": {
+          "train_median_RH": 41.29,
+          "holdout_median_RH": 24.23,
+          "rh_holdout_over_train": 0.587,
+          "train_median_peak_F": 1.1029,
+          "holdout_median_peak_F": 1.1174,
+          "peak_holdout_over_train": 1.0132,
+          "train_median_room_F": 70.93,
+          "holdout_median_room_F": 73.33,
+          "spearman_peak_vs_RH_train": -0.026,
+          "spearman_peak_vs_RH_holdout": 0.002,
+          "spearman_peak_vs_RH_all": -0.105
+        }
+      },
+      "mean_peak_holdout_over_train": 1.0026,
+      "mean_rh_holdout_over_train": 0.601
+    },
+    "binned_peak_vs_room_temperature": {
+      "covariate": "baseline_mean_F",
+      "label": "Room temperature (\u00b0F)",
+      "nodes": {
+        "Byrne417_11": [
+          {
+            "bin_left": 65.509,
+            "bin_right": 68.219,
+            "bin_center": 66.864,
+            "n": 298,
+            "median_peak_F": 1.2278,
+            "median_x": 67.442
+          },
+          {
+            "bin_left": 68.219,
+            "bin_right": 69.576,
+            "bin_center": 68.897,
+            "n": 298,
+            "median_peak_F": 1.2426,
+            "median_x": 68.797
+          },
+          {
+            "bin_left": 69.576,
+            "bin_right": 71.004,
+            "bin_center": 70.29,
+            "n": 298,
+            "median_peak_F": 1.2031,
+            "median_x": 70.353
+          },
+          {
+            "bin_left": 71.004,
+            "bin_right": 71.936,
+            "bin_center": 71.47,
+            "n": 298,
+            "median_peak_F": 1.2268,
+            "median_x": 71.432
+          },
+          {
+            "bin_left": 71.936,
+            "bin_right": 72.719,
+            "bin_center": 72.328,
+            "n": 297,
+            "median_peak_F": 1.2246,
+            "median_x": 72.308
+          },
+          {
+            "bin_left": 72.719,
+            "bin_right": 74.012,
+            "bin_center": 73.365,
+            "n": 298,
+            "median_peak_F": 1.214,
+            "median_x": 73.219
+          },
+          {
+            "bin_left": 74.012,
+            "bin_right": 76.453,
+            "bin_center": 75.233,
+            "n": 298,
+            "median_peak_F": 1.2237,
+            "median_x": 75.185
+          },
+          {
+            "bin_left": 76.453,
+            "bin_right": 86.519,
+            "bin_center": 81.486,
+            "n": 298,
+            "median_peak_F": 1.1987,
+            "median_x": 80.407
+          }
+        ],
+        "Byrne417_12": [
+          {
+            "bin_left": 65.222,
+            "bin_right": 67.975,
+            "bin_center": 66.599,
+            "n": 298,
+            "median_peak_F": 1.09,
+            "median_x": 67.17
+          },
+          {
+            "bin_left": 67.975,
+            "bin_right": 69.39,
+            "bin_center": 68.683,
+            "n": 298,
+            "median_peak_F": 1.1153,
+            "median_x": 68.602
+          },
+          {
+            "bin_left": 69.39,
+            "bin_right": 70.929,
+            "bin_center": 70.16,
+            "n": 298,
+            "median_peak_F": 1.0878,
+            "median_x": 70.206
+          },
+          {
+            "bin_left": 70.929,
+            "bin_right": 71.89,
+            "bin_center": 71.41,
+            "n": 298,
+            "median_peak_F": 1.122,
+            "median_x": 71.358
+          },
+          {
+            "bin_left": 71.89,
+            "bin_right": 72.705,
+            "bin_center": 72.297,
+            "n": 298,
+            "median_peak_F": 1.1141,
+            "median_x": 72.272
+          },
+          {
+            "bin_left": 72.705,
+            "bin_right": 74.051,
+            "bin_center": 73.378,
+            "n": 298,
+            "median_peak_F": 1.1098,
+            "median_x": 73.26
+          },
+          {
+            "bin_left": 74.051,
+            "bin_right": 76.576,
+            "bin_center": 75.314,
+            "n": 298,
+            "median_peak_F": 1.1123,
+            "median_x": 75.333
+          },
+          {
+            "bin_left": 76.576,
+            "bin_right": 86.814,
+            "bin_center": 81.695,
+            "n": 298,
+            "median_peak_F": 1.1109,
+            "median_x": 80.676
+          }
+        ]
+      }
+    },
+    "binned_peak_vs_humidity": {
+      "covariate": "baseline_RH",
+      "label": "Room humidity (%RH)",
+      "nodes": {
+        "Byrne417_11": [
+          {
+            "bin_left": 14.821,
+            "bin_right": 24.032,
+            "bin_center": 19.427,
+            "n": 298,
+            "median_peak_F": 1.2095,
+            "median_x": 21.959
+          },
+          {
+            "bin_left": 24.032,
+            "bin_right": 27.507,
+            "bin_center": 25.77,
+            "n": 298,
+            "median_peak_F": 1.2114,
+            "median_x": 25.758
+          },
+          {
+            "bin_left": 27.507,
+            "bin_right": 32.451,
+            "bin_center": 29.979,
+            "n": 298,
+            "median_peak_F": 1.2315,
+            "median_x": 29.683
+          },
+          {
+            "bin_left": 32.451,
+            "bin_right": 37.508,
+            "bin_center": 34.98,
+            "n": 298,
+            "median_peak_F": 1.222,
+            "median_x": 35.174
+          },
+          {
+            "bin_left": 37.508,
+            "bin_right": 41.398,
+            "bin_center": 39.453,
+            "n": 297,
+            "median_peak_F": 1.2254,
+            "median_x": 39.954
+          },
+          {
+            "bin_left": 41.398,
+            "bin_right": 45.927,
+            "bin_center": 43.663,
+            "n": 298,
+            "median_peak_F": 1.2138,
+            "median_x": 43.364
+          },
+          {
+            "bin_left": 45.927,
+            "bin_right": 52.264,
+            "bin_center": 49.096,
+            "n": 298,
+            "median_peak_F": 1.2189,
+            "median_x": 48.147
+          },
+          {
+            "bin_left": 52.264,
+            "bin_right": 73.921,
+            "bin_center": 63.093,
+            "n": 298,
+            "median_peak_F": 1.2334,
+            "median_x": 55.884
+          }
+        ],
+        "Byrne417_12": [
+          {
+            "bin_left": 12.225,
+            "bin_right": 21.787,
+            "bin_center": 17.006,
+            "n": 298,
+            "median_peak_F": 1.1157,
+            "median_x": 19.688
+          },
+          {
+            "bin_left": 21.787,
+            "bin_right": 25.539,
+            "bin_center": 23.663,
+            "n": 298,
+            "median_peak_F": 1.1095,
+            "median_x": 23.79
+          },
+          {
+            "bin_left": 25.539,
+            "bin_right": 30.719,
+            "bin_center": 28.129,
+            "n": 298,
+            "median_peak_F": 1.1264,
+            "median_x": 27.799
+          },
+          {
+            "bin_left": 30.719,
+            "bin_right": 35.931,
+            "bin_center": 33.325,
+            "n": 298,
+            "median_peak_F": 1.1031,
+            "median_x": 33.568
+          },
+          {
+            "bin_left": 35.931,
+            "bin_right": 39.87,
+            "bin_center": 37.9,
+            "n": 298,
+            "median_peak_F": 1.1101,
+            "median_x": 38.415
+          },
+          {
+            "bin_left": 39.87,
+            "bin_right": 44.382,
+            "bin_center": 42.126,
+            "n": 298,
+            "median_peak_F": 1.0986,
+            "median_x": 41.807
+          },
+          {
+            "bin_left": 44.382,
+            "bin_right": 50.804,
+            "bin_center": 47.593,
+            "n": 298,
+            "median_peak_F": 1.0771,
+            "median_x": 46.777
+          },
+          {
+            "bin_left": 50.804,
+            "bin_right": 72.048,
+            "bin_center": 61.426,
+            "n": 298,
+            "median_peak_F": 1.1129,
+            "median_x": 54.406
+          }
+        ]
+      }
+    },
+    "binned_peak_vs_room_change": {
+      "covariate": "abs_drift_F",
+      "label": "Room change over 30 min (\u00b0F)",
+      "nodes": {
+        "Byrne417_11": [
+          {
+            "bin_left": -0.001,
+            "bin_right": 0.034,
+            "bin_center": 0.016,
+            "n": 298,
+            "median_peak_F": 1.2291,
+            "median_x": 0.017
+          },
+          {
+            "bin_left": 0.034,
+            "bin_right": 0.07,
+            "bin_center": 0.052,
+            "n": 298,
+            "median_peak_F": 1.2281,
+            "median_x": 0.052
+          },
+          {
+            "bin_left": 0.07,
+            "bin_right": 0.112,
+            "bin_center": 0.091,
+            "n": 298,
+            "median_peak_F": 1.222,
+            "median_x": 0.089
+          },
+          {
+            "bin_left": 0.112,
+            "bin_right": 0.166,
+            "bin_center": 0.139,
+            "n": 298,
+            "median_peak_F": 1.2104,
+            "median_x": 0.138
+          },
+          {
+            "bin_left": 0.166,
+            "bin_right": 0.246,
+            "bin_center": 0.206,
+            "n": 297,
+            "median_peak_F": 1.2257,
+            "median_x": 0.204
+          },
+          {
+            "bin_left": 0.246,
+            "bin_right": 0.365,
+            "bin_center": 0.305,
+            "n": 298,
+            "median_peak_F": 1.2163,
+            "median_x": 0.292
+          },
+          {
+            "bin_left": 0.365,
+            "bin_right": 0.574,
+            "bin_center": 0.469,
+            "n": 298,
+            "median_peak_F": 1.2142,
+            "median_x": 0.451
+          },
+          {
+            "bin_left": 0.574,
+            "bin_right": 3.898,
+            "bin_center": 2.236,
+            "n": 298,
+            "median_peak_F": 1.2099,
+            "median_x": 0.755
+          }
+        ],
+        "Byrne417_12": [
+          {
+            "bin_left": -0.001,
+            "bin_right": 0.038,
+            "bin_center": 0.018,
+            "n": 298,
+            "median_peak_F": 1.1195,
+            "median_x": 0.017
+          },
+          {
+            "bin_left": 0.038,
+            "bin_right": 0.075,
+            "bin_center": 0.056,
+            "n": 298,
+            "median_peak_F": 1.1147,
+            "median_x": 0.056
+          },
+          {
+            "bin_left": 0.075,
+            "bin_right": 0.121,
+            "bin_center": 0.098,
+            "n": 298,
+            "median_peak_F": 1.1073,
+            "median_x": 0.098
+          },
+          {
+            "bin_left": 0.121,
+            "bin_right": 0.184,
+            "bin_center": 0.152,
+            "n": 298,
+            "median_peak_F": 1.1102,
+            "median_x": 0.149
+          },
+          {
+            "bin_left": 0.184,
+            "bin_right": 0.266,
+            "bin_center": 0.225,
+            "n": 298,
+            "median_peak_F": 1.0989,
+            "median_x": 0.219
+          },
+          {
+            "bin_left": 0.266,
+            "bin_right": 0.384,
+            "bin_center": 0.325,
+            "n": 298,
+            "median_peak_F": 1.1136,
+            "median_x": 0.316
+          },
+          {
+            "bin_left": 0.384,
+            "bin_right": 0.599,
+            "bin_center": 0.491,
+            "n": 298,
+            "median_peak_F": 1.1088,
+            "median_x": 0.483
+          },
+          {
+            "bin_left": 0.599,
+            "bin_right": 3.515,
+            "bin_center": 2.057,
+            "n": 298,
+            "median_peak_F": 1.0979,
+            "median_x": 0.829
+          }
+        ]
+      }
+    },
+    "binned_peak_vs_time_of_day": {
+      "covariate": "hour_local",
+      "label": "Time of day (Chicago hour)",
+      "nodes": {
+        "Byrne417_11": [
+          {
+            "bin_left": 0.0,
+            "bin_right": 3.0,
+            "bin_center": 1.5,
+            "n": 300,
+            "median_peak_F": 1.2328,
+            "median_x": 1.5
+          },
+          {
+            "bin_left": 3.0,
+            "bin_right": 6.0,
+            "bin_center": 4.5,
+            "n": 300,
+            "median_peak_F": 1.216,
+            "median_x": 4.492
+          },
+          {
+            "bin_left": 6.0,
+            "bin_right": 9.0,
+            "bin_center": 7.5,
+            "n": 299,
+            "median_peak_F": 1.2119,
+            "median_x": 7.5
+          },
+          {
+            "bin_left": 9.0,
+            "bin_right": 12.0,
+            "bin_center": 10.5,
+            "n": 300,
+            "median_peak_F": 1.2107,
+            "median_x": 10.492
+          },
+          {
+            "bin_left": 12.0,
+            "bin_right": 15.0,
+            "bin_center": 13.5,
+            "n": 295,
+            "median_peak_F": 1.2153,
+            "median_x": 13.483
+          },
+          {
+            "bin_left": 15.0,
+            "bin_right": 18.0,
+            "bin_center": 16.5,
+            "n": 294,
+            "median_peak_F": 1.2212,
+            "median_x": 16.492
+          },
+          {
+            "bin_left": 18.0,
+            "bin_right": 21.0,
+            "bin_center": 19.5,
+            "n": 298,
+            "median_peak_F": 1.2188,
+            "median_x": 19.508
+          },
+          {
+            "bin_left": 21.0,
+            "bin_right": 24.0,
+            "bin_center": 22.5,
+            "n": 297,
+            "median_peak_F": 1.2375,
+            "median_x": 22.483
+          }
+        ],
+        "Byrne417_12": [
+          {
+            "bin_left": 0.0,
+            "bin_right": 3.0,
+            "bin_center": 1.5,
+            "n": 300,
+            "median_peak_F": 1.1199,
+            "median_x": 1.508
+          },
+          {
+            "bin_left": 3.0,
+            "bin_right": 6.0,
+            "bin_center": 4.5,
+            "n": 300,
+            "median_peak_F": 1.1036,
+            "median_x": 4.492
+          },
+          {
+            "bin_left": 6.0,
+            "bin_right": 9.0,
+            "bin_center": 7.5,
+            "n": 300,
+            "median_peak_F": 1.0914,
+            "median_x": 7.492
+          },
+          {
+            "bin_left": 9.0,
+            "bin_right": 12.0,
+            "bin_center": 10.5,
+            "n": 299,
+            "median_peak_F": 1.1067,
+            "median_x": 10.5
+          },
+          {
+            "bin_left": 12.0,
+            "bin_right": 15.0,
+            "bin_center": 13.5,
+            "n": 295,
+            "median_peak_F": 1.1157,
+            "median_x": 13.483
+          },
+          {
+            "bin_left": 15.0,
+            "bin_right": 18.0,
+            "bin_center": 16.5,
+            "n": 294,
+            "median_peak_F": 1.1114,
+            "median_x": 16.492
+          },
+          {
+            "bin_left": 18.0,
+            "bin_right": 21.0,
+            "bin_center": 19.5,
+            "n": 298,
+            "median_peak_F": 1.1053,
+            "median_x": 19.508
+          },
+          {
+            "bin_left": 21.0,
+            "bin_right": 24.0,
+            "bin_center": 22.5,
+            "n": 298,
+            "median_peak_F": 1.1217,
+            "median_x": 22.492
+          }
+        ]
+      }
+    },
+    "decision": {
+      "correct_on_device": false,
+      "correct_on_host_optional": "Optional: flag pulses during unusually fast room change (|30-min drift| high) when reviewing odd shape scores.",
+      "weak_dependence": true,
+      "max_abs_spearman_peak_vs_room": 0.104,
+      "mean_r2_room_model_peak": 0.0185,
+      "mean_iqr_ratio_after_correction": 0.997,
+      "strongest_peak_links": [
+        {
+          "covariate": "abs_drift_F",
+          "label": "Room change over 30 min (\u00b0F)",
+          "abs_spearman_mean": 0.104
+        },
+        {
+          "covariate": "baseline_RH",
+          "label": "Room humidity (%RH)",
+          "abs_spearman_mean": 0.017
+        },
+        {
+          "covariate": "baseline_mean_F",
+          "label": "Room temperature (\u00b0F)",
+          "abs_spearman_mean": 0.011
+        },
+        {
+          "covariate": "hour_local",
+          "label": "Time of day (Chicago hour)",
+          "abs_spearman_mean": 0.004
+        }
+      ],
+      "verdict": "The room barely changes the early heat-pulse peak on Sensors 11 and 12. The strongest training-week link to peak height is only |r|\u22480.10, a linear room correction explains about 1.8% of peak variance and leaves the normal band at roughly 100% of its raw width. Room humidity fell to about 60% of the training median in the holdout weeks, while peak height stayed near 1.00\u00d7. Do not build a room-state correction into the first firmware integrity check; optional host-side monitoring of fast room change is enough."
+    }
+  }
+}
