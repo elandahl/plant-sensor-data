@@ -1,0 +1,30 @@
+{
+  "firmware_science": "pico-sensors-0.97",
+  "science_calendar": {
+    "start": "2026-10-14",
+    "end": "2026-12-04"
+  },
+  "commissioning_exclude": [
+    "2026-10-12",
+    "2026-10-13"
+  ],
+  "train": {
+    "start": "2026-10-14",
+    "end": "2026-11-14",
+    "note": "Threshold / template fitting; FAR model fitting"
+  },
+  "holdout": {
+    "start": "2026-11-15",
+    "end": "2026-12-04",
+    "note": "FAR evaluation without retuning"
+  },
+  "blind_fault": {
+    "policy": "Timestamp held out until detectors and thresholds are frozen. These calendar splits were chosen without consulting the fault time."
+  },
+  "early_peak_window_s": 20.0,
+  "complete_definition": {
+    "n_baseline_ge": 5,
+    "t_max_s_ge": 1800.0
+  },
+  "frozen_utc": "2026-12-05T09:34:35Z"
+}
