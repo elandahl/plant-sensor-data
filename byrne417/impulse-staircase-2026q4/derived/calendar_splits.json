@@ -8,8 +8,13 @@
     "2026-10-12",
     "2026-10-13"
   ],
-  "train": {
+  "settling": {
     "start": "2026-10-14",
+    "end": "2026-10-15",
+    "note": "Different coupling regime before an abrupt all-node change on Oct 15; excluded from templates and thresholds (see protocols/PREREGISTRATION.md)"
+  },
+  "train": {
+    "start": "2026-10-16",
     "end": "2026-11-14",
     "note": "Threshold / template fitting; FAR model fitting"
   },
@@ -26,5 +31,5 @@
     "n_baseline_ge": 5,
     "t_max_s_ge": 1800.0
   },
-  "frozen_utc": "2026-12-05T09:34:35Z"
+  "frozen_utc": "2026-12-05T11:11:39Z"
 }

@@ -1,7 +1,7 @@
 # Byrne 417 impulse hygiene — QC note
 
-Generated (UTC): `2026-12-05T09:34:35Z`
-plant-sensor-data commit: `17139e3b8de2`
+Generated (UTC): `2026-12-05T11:11:39Z`
+plant-sensor-data commit: `6bd2cc8547a4`
 
 ## Row accounting
 
@@ -34,7 +34,8 @@ plant-sensor-data commit: `17139e3b8de2`
 
 ### Splits (blind-safe)
 
-- Train: `2026-10-14` → `2026-11-14` (4597 impulses)
+- Settling (excluded from templates/thresholds): `2026-10-14` → `2026-10-15` (288 impulses)
+- Train: `2026-10-16` → `2026-11-14` (4309 impulses)
 - Holdout: `2026-11-15` → `2026-12-04` (2847 impulses)
 - Policy: Timestamp held out until detectors and thresholds are frozen. These calendar splits were chosen without consulting the fault time.
 

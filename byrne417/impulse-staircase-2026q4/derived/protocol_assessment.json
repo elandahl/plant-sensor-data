@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-05T10:21:38Z",
-  "data_commit": "b75e79f",
-  "integrity_commit": "f64fcfa",
+  "generated_utc": "2026-12-05T11:11:44Z",
+  "data_commit": "6bd2cc8",
+  "integrity_commit": "8862596",
   "campaign": "byrne417/impulse-staircase-2026q4",
   "aht20_quant_F_approx": 0.018,
   "n_science_cycles": 7444,
@@ -16,8 +16,13 @@
       "2026-10-12",
       "2026-10-13"
     ],
-    "train": {
+    "settling": {
       "start": "2026-10-14",
+      "end": "2026-10-15",
+      "note": "Different coupling regime before an abrupt all-node change on Oct 15; excluded from templates and thresholds (see protocols/PREREGISTRATION.md)"
+    },
+    "train": {
+      "start": "2026-10-16",
       "end": "2026-11-14",
       "note": "Threshold / template fitting; FAR model fitting"
     },
@@ -34,13 +39,13 @@
       "n_baseline_ge": 5,
       "t_max_s_ge": 1800.0
     },
-    "frozen_utc": "2026-12-05T09:34:35Z"
+    "frozen_utc": "2026-12-05T11:11:39Z"
   },
   "per_node": {
     "Byrne417_10": {
       "label": "Sensor 10",
       "n_complete": 2479,
-      "n_train": 1531,
+      "n_train": 1435,
       "n_holdout": 948,
       "peak_mean_F": 0.0933,
       "peak_std_F": 0.1008,
@@ -61,7 +66,7 @@
     "Byrne417_11": {
       "label": "Sensor 11",
       "n_complete": 2479,
-      "n_train": 1531,
+      "n_train": 1435,
       "n_holdout": 948,
       "peak_mean_F": 1.1843,
       "peak_std_F": 0.1739,
@@ -82,7 +87,7 @@
     "Byrne417_12": {
       "label": "Sensor 12",
       "n_complete": 2480,
-      "n_train": 1532,
+      "n_train": 1436,
       "n_holdout": 948,
       "peak_mean_F": 1.0814,
       "peak_std_F": 0.1275,

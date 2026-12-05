@@ -1,8 +1,8 @@
 # Byrne 417 — protocol assessment (Workstream A)
 
-Generated (UTC): `2026-12-05T10:21:38Z`
-plant-sensor-data commit: `b75e79f`
-plant-sensor-byrne-integrity commit: `f64fcfa`
+Generated (UTC): `2026-12-05T11:11:44Z`
+plant-sensor-data commit: `6bd2cc8`
+plant-sensor-byrne-integrity commit: `8862596`
 
 Blind-safe: train/holdout calendar from `calendar_splits.json`; fault timestamp not consulted.
 
@@ -75,6 +75,6 @@ _High common-mode means peer residuals reject shared HVAC/room drift, but fail f
 
 ## Splits (unchanged)
 
-- Train: `2026-10-14` → `2026-11-14` (4594 complete impulses)
+- Train: `2026-10-16` → `2026-11-14` (4306 complete impulses)
 - Holdout: `2026-11-15` → `2026-12-04` (2844 complete impulses)
 
