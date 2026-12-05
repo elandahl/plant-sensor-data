@@ -1,8 +1,8 @@
 # Byrne 417 — protocol assessment (Workstream A)
 
-Generated (UTC): `2026-12-05T10:04:34Z`
-plant-sensor-data commit: `17139e3`
-plant-sensor-byrne-integrity commit: `921c8bb`
+Generated (UTC): `2026-12-05T10:21:38Z`
+plant-sensor-data commit: `b75e79f`
+plant-sensor-byrne-integrity commit: `f64fcfa`
 
 Blind-safe: train/holdout calendar from `calendar_splits.json`; fault timestamp not consulted.
 
@@ -26,11 +26,11 @@ Protocol works on Sensors 11 and 12. Sensor 10 must be re-coupled before it can 
 
 ## Per-node coupling
 
-| Sensor | n | median peak rise (°F) | median t_peak (s) | peak CV | median |30-min room drift| (°F) | peak / drift | usable? |
-|--------|---|----------------------|-------------------|---------|--------------------------------|--------------|---------|
-| Sensor 10 | 2479 | 0.076 | 15.0 | 1.327 | 0.187 | 0.41 | no |
-| Sensor 11 | 2479 | 1.216 | 7.0 | 0.143 | 0.165 | 7.38 | yes |
-| Sensor 12 | 2480 | 1.105 | 8.0 | 0.115 | 0.182 | 6.06 | yes |
+| Sensor | n | mean peak rise (°F) | std (°F) | median peak rise (°F) | median t_peak (s) | peak CV | median |30-min room drift| (°F) | peak / drift | usable? |
+|--------|---|--------------------|----------|----------------------|-------------------|---------|--------------------------------|--------------|---------|
+| Sensor 10 | 2479 | 0.093 | 0.101 | 0.076 | 15.0 | 1.327 | 0.187 | 0.41 | no |
+| Sensor 11 | 2479 | 1.184 | 0.174 | 1.216 | 7.0 | 0.143 | 0.165 | 7.38 | yes |
+| Sensor 12 | 2480 | 1.081 | 0.128 | 1.105 | 8.0 | 0.115 | 0.182 | 6.06 | yes |
 
 ## Uptime and completeness
 
