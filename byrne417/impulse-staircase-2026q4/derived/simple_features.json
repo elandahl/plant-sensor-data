@@ -1,0 +1,414 @@
+{
+  "generated_utc": "2026-12-05T11:30:31Z",
+  "data_commit": "89b5c29",
+  "integrity_commit": "69c105f",
+  "features": [
+    "peak_dT_F",
+    "t_peak_s",
+    "cool_drop_F",
+    "cool_rate_F_per_s",
+    "warmth_F_s",
+    "shape_mismatch_F",
+    "rh_dip_pct",
+    "humidity_agreement",
+    "humidity_speed"
+  ],
+  "feature_labels": {
+    "peak_dT_F": "Peak height (\u00b0F)",
+    "t_peak_s": "Time to peak (s)",
+    "cool_drop_F": "Cool-down drop, peak to 60 s (\u00b0F)",
+    "cool_rate_F_per_s": "Cool-down rate, 20\u201360 s (\u00b0F/s)",
+    "warmth_F_s": "Total warmth, 0\u201360 s (\u00b0F\u00b7s)",
+    "shape_mismatch_F": "Shape mismatch (\u00b0F)",
+    "rh_dip_pct": "Humidity dip (%RH)",
+    "humidity_agreement": "Humidity agreement, 2\u20134 min",
+    "humidity_speed": "Humidity speed, 40\u201380 s"
+  },
+  "summary": {
+    "steadiness": {
+      "peak_dT_F": {
+        "label": "Peak height (\u00b0F)",
+        "rel_iqr_by_node": {
+          "Byrne417_11": 0.0908,
+          "Byrne417_12": 0.0807
+        },
+        "rel_iqr_mean": 0.0857,
+        "train_median_by_node": {
+          "Byrne417_11": 1.2244,
+          "Byrne417_12": 1.1029
+        }
+      },
+      "t_peak_s": {
+        "label": "Time to peak (s)",
+        "rel_iqr_by_node": {
+          "Byrne417_11": 0.1429,
+          "Byrne417_12": 0.1875
+        },
+        "rel_iqr_mean": 0.1652,
+        "train_median_by_node": {
+          "Byrne417_11": 7.0,
+          "Byrne417_12": 8.0
+        }
+      },
+      "cool_drop_F": {
+        "label": "Cool-down drop, peak to 60 s (\u00b0F)",
+        "rel_iqr_by_node": {
+          "Byrne417_11": 0.1331,
+          "Byrne417_12": 0.1277
+        },
+        "rel_iqr_mean": 0.1304,
+        "train_median_by_node": {
+          "Byrne417_11": 0.7429,
+          "Byrne417_12": 0.6135
+        }
+      },
+      "cool_rate_F_per_s": {
+        "label": "Cool-down rate, 20\u201360 s (\u00b0F/s)",
+        "rel_iqr_by_node": {
+          "Byrne417_11": 0.15,
+          "Byrne417_12": 0.1658
+        },
+        "rel_iqr_mean": 0.1579,
+        "train_median_by_node": {
+          "Byrne417_11": 0.0098,
+          "Byrne417_12": 0.0095
+        }
+      },
+      "warmth_F_s": {
+        "label": "Total warmth, 0\u201360 s (\u00b0F\u00b7s)",
+        "rel_iqr_by_node": {
+          "Byrne417_11": 0.0754,
+          "Byrne417_12": 0.0893
+        },
+        "rel_iqr_mean": 0.0824,
+        "train_median_by_node": {
+          "Byrne417_11": 42.2646,
+          "Byrne417_12": 41.339
+        }
+      },
+      "shape_mismatch_F": {
+        "label": "Shape mismatch (\u00b0F)",
+        "rel_iqr_by_node": {
+          "Byrne417_11": 0.6955,
+          "Byrne417_12": 0.7651
+        },
+        "rel_iqr_mean": 0.7303,
+        "train_median_by_node": {
+          "Byrne417_11": 0.0397,
+          "Byrne417_12": 0.0415
+        }
+      },
+      "rh_dip_pct": {
+        "label": "Humidity dip (%RH)",
+        "rel_iqr_by_node": {
+          "Byrne417_11": 0.3958,
+          "Byrne417_12": 0.3471
+        },
+        "rel_iqr_mean": 0.3715,
+        "train_median_by_node": {
+          "Byrne417_11": -0.6055,
+          "Byrne417_12": -0.6196
+        }
+      },
+      "humidity_agreement": {
+        "label": "Humidity agreement, 2\u20134 min",
+        "rel_iqr_by_node": {
+          "Byrne417_11": 0.2875,
+          "Byrne417_12": 0.3133
+        },
+        "rel_iqr_mean": 0.3004,
+        "train_median_by_node": {
+          "Byrne417_11": 1.0013,
+          "Byrne417_12": 1.007
+        }
+      },
+      "humidity_speed": {
+        "label": "Humidity speed, 40\u201380 s",
+        "rel_iqr_by_node": {
+          "Byrne417_11": 0.2713,
+          "Byrne417_12": 0.1735
+        },
+        "rel_iqr_mean": 0.2224,
+        "train_median_by_node": {
+          "Byrne417_11": 0.697,
+          "Byrne417_12": 0.7629
+        }
+      }
+    },
+    "independence_from_peak": {
+      "t_peak_s": {
+        "label": "Time to peak (s)",
+        "abs_spearman_vs_peak_mean": 0.18,
+        "leftover_variance_frac_mean": 0.895
+      },
+      "cool_drop_F": {
+        "label": "Cool-down drop, peak to 60 s (\u00b0F)",
+        "abs_spearman_vs_peak_mean": 0.782,
+        "leftover_variance_frac_mean": 0.329
+      },
+      "cool_rate_F_per_s": {
+        "label": "Cool-down rate, 20\u201360 s (\u00b0F/s)",
+        "abs_spearman_vs_peak_mean": 0.426,
+        "leftover_variance_frac_mean": 0.775
+      },
+      "warmth_F_s": {
+        "label": "Total warmth, 0\u201360 s (\u00b0F\u00b7s)",
+        "abs_spearman_vs_peak_mean": 0.794,
+        "leftover_variance_frac_mean": 0.313
+      },
+      "shape_mismatch_F": {
+        "label": "Shape mismatch (\u00b0F)",
+        "abs_spearman_vs_peak_mean": 0.17,
+        "leftover_variance_frac_mean": 0.69
+      },
+      "rh_dip_pct": {
+        "label": "Humidity dip (%RH)",
+        "abs_spearman_vs_peak_mean": 0.117,
+        "leftover_variance_frac_mean": 0.986
+      },
+      "humidity_agreement": {
+        "label": "Humidity agreement, 2\u20134 min",
+        "abs_spearman_vs_peak_mean": 0.042,
+        "leftover_variance_frac_mean": 1.0
+      },
+      "humidity_speed": {
+        "label": "Humidity speed, 40\u201380 s",
+        "abs_spearman_vs_peak_mean": 0.064,
+        "leftover_variance_frac_mean": 0.995
+      }
+    },
+    "season_stability": {
+      "peak_dT_F": {
+        "label": "Peak height (\u00b0F)",
+        "holdout_over_train_median": {
+          "Byrne417_11": 0.992,
+          "Byrne417_12": 1.0132
+        },
+        "holdout_over_train_mean": 1.0026
+      },
+      "t_peak_s": {
+        "label": "Time to peak (s)",
+        "holdout_over_train_median": {
+          "Byrne417_11": 1.0,
+          "Byrne417_12": 1.0
+        },
+        "holdout_over_train_mean": 1.0
+      },
+      "cool_drop_F": {
+        "label": "Cool-down drop, peak to 60 s (\u00b0F)",
+        "holdout_over_train_median": {
+          "Byrne417_11": 0.9912,
+          "Byrne417_12": 1.0308
+        },
+        "holdout_over_train_mean": 1.011
+      },
+      "cool_rate_F_per_s": {
+        "label": "Cool-down rate, 20\u201360 s (\u00b0F/s)",
+        "holdout_over_train_median": {
+          "Byrne417_11": 0.9604,
+          "Byrne417_12": 1.0086
+        },
+        "holdout_over_train_mean": 0.9845
+      },
+      "warmth_F_s": {
+        "label": "Total warmth, 0\u201360 s (\u00b0F\u00b7s)",
+        "holdout_over_train_median": {
+          "Byrne417_11": 0.9825,
+          "Byrne417_12": 0.998
+        },
+        "holdout_over_train_mean": 0.9903
+      },
+      "shape_mismatch_F": {
+        "label": "Shape mismatch (\u00b0F)",
+        "holdout_over_train_median": {
+          "Byrne417_11": 0.9208,
+          "Byrne417_12": 1.0274
+        },
+        "holdout_over_train_mean": 0.9741
+      },
+      "rh_dip_pct": {
+        "label": "Humidity dip (%RH)",
+        "holdout_over_train_median": {
+          "Byrne417_11": 0.5829,
+          "Byrne417_12": 0.6699
+        },
+        "holdout_over_train_mean": 0.6264
+      },
+      "humidity_agreement": {
+        "label": "Humidity agreement, 2\u20134 min",
+        "holdout_over_train_median": {
+          "Byrne417_11": 0.9767,
+          "Byrne417_12": 1.0324
+        },
+        "holdout_over_train_mean": 1.0046
+      },
+      "humidity_speed": {
+        "label": "Humidity speed, 40\u201380 s",
+        "holdout_over_train_median": {
+          "Byrne417_11": 0.8443,
+          "Byrne417_12": 1.0863
+        },
+        "holdout_over_train_mean": 0.9653
+      }
+    },
+    "spearman_corr_sensor11_train": {
+      "peak_dT_F": {
+        "peak_dT_F": 1.0,
+        "t_peak_s": -0.197,
+        "cool_drop_F": 0.853,
+        "cool_rate_F_per_s": 0.413,
+        "warmth_F_s": 0.796,
+        "shape_mismatch_F": -0.16,
+        "rh_dip_pct": -0.126,
+        "humidity_agreement": -0.031,
+        "humidity_speed": -0.009
+      },
+      "t_peak_s": {
+        "peak_dT_F": -0.197,
+        "t_peak_s": 1.0,
+        "cool_drop_F": -0.221,
+        "cool_rate_F_per_s": -0.068,
+        "warmth_F_s": -0.072,
+        "shape_mismatch_F": 0.072,
+        "rh_dip_pct": 0.0,
+        "humidity_agreement": -0.046,
+        "humidity_speed": 0.033
+      },
+      "cool_drop_F": {
+        "peak_dT_F": 0.853,
+        "t_peak_s": -0.221,
+        "cool_drop_F": 1.0,
+        "cool_rate_F_per_s": 0.604,
+        "warmth_F_s": 0.488,
+        "shape_mismatch_F": -0.078,
+        "rh_dip_pct": -0.097,
+        "humidity_agreement": 0.059,
+        "humidity_speed": 0.1
+      },
+      "cool_rate_F_per_s": {
+        "peak_dT_F": 0.413,
+        "t_peak_s": -0.068,
+        "cool_drop_F": 0.604,
+        "cool_rate_F_per_s": 1.0,
+        "warmth_F_s": 0.352,
+        "shape_mismatch_F": -0.129,
+        "rh_dip_pct": -0.019,
+        "humidity_agreement": 0.027,
+        "humidity_speed": 0.026
+      },
+      "warmth_F_s": {
+        "peak_dT_F": 0.796,
+        "t_peak_s": -0.072,
+        "cool_drop_F": 0.488,
+        "cool_rate_F_per_s": 0.352,
+        "warmth_F_s": 1.0,
+        "shape_mismatch_F": -0.255,
+        "rh_dip_pct": -0.091,
+        "humidity_agreement": -0.123,
+        "humidity_speed": -0.162
+      },
+      "shape_mismatch_F": {
+        "peak_dT_F": -0.16,
+        "t_peak_s": 0.072,
+        "cool_drop_F": -0.078,
+        "cool_rate_F_per_s": -0.129,
+        "warmth_F_s": -0.255,
+        "shape_mismatch_F": 1.0,
+        "rh_dip_pct": -0.079,
+        "humidity_agreement": 0.096,
+        "humidity_speed": 0.321
+      },
+      "rh_dip_pct": {
+        "peak_dT_F": -0.126,
+        "t_peak_s": 0.0,
+        "cool_drop_F": -0.097,
+        "cool_rate_F_per_s": -0.019,
+        "warmth_F_s": -0.091,
+        "shape_mismatch_F": -0.079,
+        "rh_dip_pct": 1.0,
+        "humidity_agreement": -0.379,
+        "humidity_speed": -0.644
+      },
+      "humidity_agreement": {
+        "peak_dT_F": -0.031,
+        "t_peak_s": -0.046,
+        "cool_drop_F": 0.059,
+        "cool_rate_F_per_s": 0.027,
+        "warmth_F_s": -0.123,
+        "shape_mismatch_F": 0.096,
+        "rh_dip_pct": -0.379,
+        "humidity_agreement": 1.0,
+        "humidity_speed": 0.392
+      },
+      "humidity_speed": {
+        "peak_dT_F": -0.009,
+        "t_peak_s": 0.033,
+        "cool_drop_F": 0.1,
+        "cool_rate_F_per_s": 0.026,
+        "warmth_F_s": -0.162,
+        "shape_mismatch_F": 0.321,
+        "rh_dip_pct": -0.644,
+        "humidity_agreement": 0.392,
+        "humidity_speed": 1.0
+      }
+    },
+    "steadiness_rank": [
+      "Total warmth, 0\u201360 s (\u00b0F\u00b7s)",
+      "Peak height (\u00b0F)",
+      "Cool-down drop, peak to 60 s (\u00b0F)",
+      "Cool-down rate, 20\u201360 s (\u00b0F/s)",
+      "Time to peak (s)",
+      "Humidity speed, 40\u201380 s",
+      "Humidity agreement, 2\u20134 min",
+      "Humidity dip (%RH)",
+      "Shape mismatch (\u00b0F)"
+    ],
+    "decision": {
+      "report_on_device": [
+        {
+          "feature": "peak_dT_F",
+          "why": "Steadiest temperature number; primary integrity channel; cheap."
+        },
+        {
+          "feature": "t_peak_s",
+          "why": "Fairly steady and mostly independent of peak height; cheap timing check."
+        },
+        {
+          "feature": "humidity_agreement",
+          "why": "Almost independent of peak; stable across dry season; chip self-check."
+        }
+      ],
+      "report_optional": [
+        {
+          "feature": "humidity_speed",
+          "why": "Independent of peak; catches gradual humidity slowdown; noisier than agreement."
+        }
+      ],
+      "skip_or_host_only": [
+        {
+          "feature": "warmth_F_s",
+          "why": "Very steady but redundant with peak height (|r|\u22480.8)."
+        },
+        {
+          "feature": "cool_drop_F",
+          "why": "Mostly the same information as peak height (|r|\u22480.8)."
+        },
+        {
+          "feature": "cool_rate_F_per_s",
+          "why": "Partly independent but noisier; not worth a dedicated field yet."
+        },
+        {
+          "feature": "rh_dip_pct",
+          "why": "Shrinks with drier air (holdout\u22480.6\u00d7 train); do not report raw."
+        },
+        {
+          "feature": "shape_mismatch_F",
+          "why": "Useful offline; needs a stored template and is high relative scatter. Peak + time-to-peak cover the first firmware cut."
+        }
+      ],
+      "verdict": "Firmware should compute and report peak temperature rise, time to peak, and a humidity-agreement ratio (measured \u00f7 predicted drop over ~2\u20134 minutes). Humidity response speed is a useful optional diagnostic. Skip raw humidity dip, total warmth, and cool-down for on-device fields; keep shape mismatch offline for now."
+    },
+    "n_train": 2871,
+    "n_holdout": 1896
+  }
+}
