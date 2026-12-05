@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-05T11:58:11Z",
-  "data_commit": "62faae2",
-  "integrity_commit": "d68a23b",
+  "generated_utc": "2026-12-05T17:01:49Z",
+  "data_commit": "c76b498",
+  "integrity_commit": "8f02e8e",
   "outcomes": {
     "peak_dT_F": "Peak height (\u00b0F)",
     "t_peak_s": "Time to peak (s)",
@@ -27,7 +27,7 @@
               "Byrne417_12": 0.082
             },
             "spearman_mean": 0.011,
-            "abs_spearman_mean": 0.011
+            "abs_spearman_mean": 0.072
           },
           "baseline_RH": {
             "label": "Room humidity (%RH)",
@@ -45,7 +45,7 @@
               "Byrne417_12": 0.012
             },
             "spearman_mean": 0.004,
-            "abs_spearman_mean": 0.004
+            "abs_spearman_mean": 0.008
           },
           "abs_drift_F": {
             "label": "Room change over 30 min (\u00b0F)",
@@ -78,7 +78,7 @@
               "Byrne417_12": -0.006
             },
             "spearman_mean": 0.002,
-            "abs_spearman_mean": 0.002
+            "abs_spearman_mean": 0.008
           },
           "hour_local": {
             "label": "Time of day (Chicago hour)",
@@ -182,7 +182,7 @@
               "Byrne417_12": -0.033
             },
             "spearman_mean": -0.015,
-            "abs_spearman_mean": 0.015
+            "abs_spearman_mean": 0.018
           }
         },
         "max_abs_spearman_mean": 0.115
@@ -958,19 +958,19 @@
           "abs_spearman_mean": 0.104
         },
         {
+          "covariate": "baseline_mean_F",
+          "label": "Room temperature (\u00b0F)",
+          "abs_spearman_mean": 0.072
+        },
+        {
           "covariate": "baseline_RH",
           "label": "Room humidity (%RH)",
           "abs_spearman_mean": 0.017
         },
         {
-          "covariate": "baseline_mean_F",
-          "label": "Room temperature (\u00b0F)",
-          "abs_spearman_mean": 0.011
-        },
-        {
           "covariate": "hour_local",
           "label": "Time of day (Chicago hour)",
-          "abs_spearman_mean": 0.004
+          "abs_spearman_mean": 0.008
         }
       ],
       "verdict": "The room barely changes the early heat-pulse peak on Sensors 11 and 12. The strongest training-week link to peak height is only |r|\u22480.10, a linear room correction explains about 1.8% of peak variance and leaves the normal band at roughly 100% of its raw width. Room humidity fell to about 60% of the training median in the holdout weeks, while peak height stayed near 1.00\u00d7. Do not build a room-state correction into the first firmware integrity check; optional host-side monitoring of fast room change is enough."
