@@ -1,0 +1,104 @@
+{
+  "generated_utc": "2026-12-05T10:56:58Z",
+  "data_commit": "dd5dcac",
+  "integrity_commit": "a460190",
+  "rules": {
+    "channels": [
+      "Byrne417_11",
+      "Byrne417_12"
+    ],
+    "reference_window": [
+      "2026-10-16",
+      "2026-11-14"
+    ],
+    "threshold_quantile": 0.99,
+    "min_consecutive_pulses": 3,
+    "joint_pad_hours": 1.0,
+    "archive_edge_exclude_hours": 1.0
+  },
+  "archive_span_utc": [
+    "2026-10-14T00:04:01Z",
+    "2026-12-04T18:13:30Z"
+  ],
+  "thresholds_F": {
+    "Byrne417_11": 0.1868,
+    "Byrne417_12": 0.1703
+  },
+  "sensor_runs": {
+    "Byrne417_11": [
+      {
+        "n_pulses": 77,
+        "first_abnormal": "2026-10-14T00:26:24Z",
+        "last_abnormal": "2026-10-15T14:29:03Z",
+        "last_normal_before": null,
+        "first_normal_after": "2026-10-15T14:59:08Z"
+      }
+    ],
+    "Byrne417_12": [
+      {
+        "n_pulses": 10,
+        "first_abnormal": "2026-10-14T00:04:01Z",
+        "last_abnormal": "2026-10-14T04:34:13Z",
+        "last_normal_before": null,
+        "first_normal_after": "2026-10-14T05:04:16Z"
+      },
+      {
+        "n_pulses": 65,
+        "first_abnormal": "2026-10-14T06:04:20Z",
+        "last_abnormal": "2026-10-15T14:06:29Z",
+        "last_normal_before": "2026-10-14T05:34:18Z",
+        "first_normal_after": "2026-10-15T14:36:31Z"
+      }
+    ]
+  },
+  "joint_events": [
+    {
+      "Byrne417_11": {
+        "n_pulses": 77,
+        "first_abnormal": "2026-10-14T00:26:24Z",
+        "last_abnormal": "2026-10-15T14:29:03Z",
+        "last_normal_before": null,
+        "first_normal_after": "2026-10-15T14:59:08Z"
+      },
+      "Byrne417_12": {
+        "n_pulses": 10,
+        "first_abnormal": "2026-10-14T00:04:01Z",
+        "last_abnormal": "2026-10-14T04:34:13Z",
+        "last_normal_before": null,
+        "first_normal_after": "2026-10-14T05:04:16Z"
+      }
+    },
+    {
+      "Byrne417_11": {
+        "n_pulses": 77,
+        "first_abnormal": "2026-10-14T00:26:24Z",
+        "last_abnormal": "2026-10-15T14:29:03Z",
+        "last_normal_before": null,
+        "first_normal_after": "2026-10-15T14:59:08Z"
+      },
+      "Byrne417_12": {
+        "n_pulses": 65,
+        "first_abnormal": "2026-10-14T06:04:20Z",
+        "last_abnormal": "2026-10-15T14:06:29Z",
+        "last_normal_before": "2026-10-14T05:34:18Z",
+        "first_normal_after": "2026-10-15T14:36:31Z"
+      }
+    }
+  ],
+  "candidate_fault_times": [
+    {
+      "kind": "offset",
+      "bracket_utc": [
+        "2026-10-15T14:29:03Z",
+        "2026-10-15T14:59:08Z"
+      ]
+    },
+    {
+      "kind": "offset",
+      "bracket_utc": [
+        "2026-10-15T14:29:03Z",
+        "2026-10-15T14:59:08Z"
+      ]
+    }
+  ]
+}
